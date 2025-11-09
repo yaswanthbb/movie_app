@@ -1,38 +1,161 @@
-.App {
+.details-container {
+  padding: 40px;
+}
+
+.movie-info {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.movie-info img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.movie-text p {
+  margin: 6px 0;
+}
+
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+}
+
+.cast-card {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.cast-card img {
+  width: 100%;
+  border-radius: 8px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.nav-bar {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
+  padding: 10px 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  position: relative;
+  background: #fff;
+}
+
+.nav-bar h2 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-list button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.search-box {
+  background-color: transparent;
+  display: flex;
+  padding: 2px;
+  margin-top: 10px;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid black;
+}
+
+.search-box input {
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  background-color: transparent;
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  border: none;
+  padding: 0px;
+  margin: 0px;
+}
+.search-icon {
+  font-size: 16px;
+}
+
+@media (max-width: 700px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-list {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    display: none;
+  }
+
+  .nav-list.show {
+    display: flex;
+  }
+}
+
+
+.popular-container {
+  padding: 40px;
+}
+
+.movie-title {
+  font-size: 16px;
+  font-weight: 500px;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.movie-card {
+  text-align: center;
+  border-radius: 6px;
+  padding: 10px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.movie-card button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: black;
   color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
